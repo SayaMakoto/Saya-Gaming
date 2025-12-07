@@ -1,0 +1,70 @@
+    .form {
+        max-width: 700px;
+        margin: 20px auto;
+        background: white;
+        border: 1px solid lightgray;
+        border-radius: 6px;
+        padding: 25px;
+    }
+    .form h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: green;
+        font-size: 22px;
+        font-weight: 700;
+    }
+    .form label {
+        display: block;         
+        margin: 12px 0 6px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .form input, .form textarea {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 14px;
+        border: 1px solid lightgray;
+        border-radius: 4px;
+        margin-bottom: 4px;        
+    }
+    .form textarea {
+        min-height: 90px;
+    }
+    .form input:focus, .form textarea:focus {
+        border-color: darkgreen;
+    }
+    .form input[type="radio"] {
+        width: auto;
+        margin: 0 5px 0 0; /* chỉ cách nhau 5px bên phải */
+        vertical-align: middle; /* căn giữa với chữ Nam/Nữ */
+    }
+
+    .form .gender-group {
+        display: flex;
+        align-items: center;
+        gap: 15px; /* khoảng cách giữa Nam và Nữ */
+        margin-bottom: 8px;
+    }
+
+
+    .form button {
+        background-color: green;
+        border: none;
+        color: white;
+        padding: 10px 18px;
+        border-radius: 6px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+    .form button:hover {
+        background-color: darkgreen;
+    }
+
+    .error {
+        display: block;                
+        color: #e74c3c;               
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 6px;           
+    }

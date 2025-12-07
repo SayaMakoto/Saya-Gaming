@@ -1,0 +1,223 @@
+    .main-nav .nav { 
+        display: flex; 
+        gap: 18px; 
+        align-items: center; 
+    }
+    .main-nav .nav li { 
+        position: relative; 
+        list-style: none; 
+    }
+    .main-nav .nav > li > a {
+        color: #ffffff;
+        padding: 8px 14px;
+        display: inline-block;
+        border-radius: 18px;
+    }
+    .main-nav .nav li.dropdown:hover > .dropdown-menu {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+    }
+    .main-nav .nav .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #e6f6ff;
+        border-radius: 12px;
+        padding: 8px;
+        min-width: 200px;
+        box-shadow: 0 10px 30px rgba(6,20,40,0.16);
+        z-index: 9999;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: opacity .16s ease, transform .16s ease;
+    }
+    .main-nav .nav .dropdown-menu > li { margin: 6px 6px; }
+    .main-nav .nav .dropdown-menu > li > a.menu-item {
+        display: block;
+        text-align: center;
+        padding: 10px 18px;
+        color: #0a2433;
+        text-decoration: none;
+        border-radius: 8px;
+        white-space: nowrap;
+        transition: background .16s ease, color .16s ease;
+    }
+    .main-nav .nav .dropdown-menu > li > a.menu-item:hover {
+        background: #cfeeff;
+        color: #0a2433;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu {
+        position: relative;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu > .submenu {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 100%;
+        background: #e6f6ff;
+        border-radius: 12px;
+        padding: 8px;
+        min-width: 200px;
+        box-shadow: 0 10px 30px rgba(6,20,40,0.16);
+        z-index: 10000;
+        opacity: 0;
+        transform: translateX(5px);
+        transition: opacity .16s ease, transform .16s ease;
+        pointer-events: none;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu:hover > .submenu {
+        display: block;
+        opacity: 1;
+        transform: translateX(0);
+        pointer-events: auto;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu > a::after {
+        font-size: 11px;
+        margin-left: 6px;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu {
+        padding-right: 6px;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu:hover > .submenu {
+        display: block;
+    }
+    .main-nav .nav .dropdown-menu .has-submenu > .submenu {
+        margin-left: -2px;
+    }
+    .main-nav .nav a.register-btn {
+        background: #ff6b6b;
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 18px;
+    }
+    @media (max-width: 991px) {
+        .main-nav .nav { flex-direction: column; gap: 10px; }
+        .main-nav .nav li.dropdown > .dropdown-menu,
+        .main-nav .nav .dropdown-menu .has-submenu > .submenu {
+            position: static;
+            transform: none;
+            opacity: 1;
+            display: none;
+        }
+    }
+    .main-nav .nav .dropdown-menu a.menu-item,
+    .main-nav .nav .submenu a.menu-item {
+        color: #0a2433 !important; 
+        font-weight: 500;
+    }
+    .main-nav .nav .dropdown-menu a.menu-item:hover,
+    .main-nav .nav .submenu a.menu-item:hover {
+        background: #cfeeff;
+        color: #0a2433 !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item {
+        color: #0a2433 !important;  
+        background: #e6f6ff !important; 
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item:hover {
+        background: #cfeeff !important; 
+        color: #0a2433 !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu {
+        z-index: 9999;
+    }
+    .main-nav .nav .dropdown-menu .submenu li {
+        display: block;
+        width: 100%;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item {
+        display: block;
+        padding: 10px 16px;
+        line-height: 1.5;
+        white-space: normal;
+        text-align: left;
+        color: #0a2433 !important;
+        background: #e6f6ff !important;
+        border-radius: 8px;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item:hover {
+        background: #cfeeff !important;
+        color: #0a2433 !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu > li {
+        margin: 4px 0;
+    }
+    .main-nav .nav .dropdown-menu .submenu li {
+        display: block;
+        width: 180px; 
+        position: relative;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        height: 40px;
+        background: #e6f6ff !important;
+        border-radius: 8px;
+        color: #0a2433 !important;
+        text-align: center;
+        white-space: nowrap;      
+        overflow: hidden;          
+        text-overflow: ellipsis;   
+        transition: background 0.3s ease;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item:hover {
+        background: #cfeeff !important;
+        color: #0a2433 !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu > li {
+        margin: 4px 0;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        height: 40px;
+        background: #e6f6ff !important;
+        border-radius: 8px;
+        color: #0a2433 !important;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        transition: background 0.3s ease;
+        text-transform: none !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item::first-letter {
+        text-transform: uppercase;
+    }
+    .main-nav .nav .dropdown-menu .submenu a.menu-item:hover {
+        background: #cfeeff !important;
+        color: #0a2433 !important;
+    }
+    .main-nav .nav .dropdown-menu .submenu > li {
+        margin: 4px 0;
+    }
+    .main-nav .nav li.dropdown {
+        position: relative;
+    }
+
+    .main-nav .nav li.dropdown:hover > .dropdown-menu {
+        display: block !important;
+        opacity: 1 !important;
+        transform: translateY(0) !important;
+    }
+
+    .main-nav .nav .dropdown-menu {
+        top: 90% !important;
+        margin-top: 0 !important;
+        pointer-events: auto !important;
+    }
+
+    .main-nav .nav li.dropdown::after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        right: 0;
+        height: 10px;
+    }
